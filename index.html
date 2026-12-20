@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WBTVGGF4">
+  </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bolsa Mochila Pet Astronauta Visão Panorâmica | R$ 15,99 • Entrega Grátis Nacional</title>
@@ -923,3 +930,10 @@
   </script>
 </body>
 </html>
+```[cite: 1, 2]
+
+### Dica rápida antes de testar
+* **Se você tem `obrigado.html`:** o botão de confirmação do pagamento redireciona para `/obrigado.html`[cite: 2] — vale conferir se a tag ou evento de conversão do Ads/GTM também está lá ou disparando no momento certo.
+* **Ao clicar em "Testar instalação" no painel:** publique o novo `index.html` no seu deploy antes de testar, senão a ferramenta vai ler a versão antiga.
+
+Quer que eu já ajuste algum evento de clique (como abrir o modal do PIX ou gerar o PIX) para enviar para o `dataLayer` também?
