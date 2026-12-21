@@ -4,7 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pedido Confirmado! • WCR Ofertas Pet</title>
-  <!-- Cole aqui a tag global do Google Ads (gtag.js) e o evento de conversão de compra -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18640757895"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'AW-18640757895');
+  </script>
+  <!-- Event snippet for Compra (1) conversion page -->
+  <script>
+    gtag('event', 'conversion', {
+      'send_to': 'AW-18640757895/bRA1CJv6hNEdEIfJzbhF',
+      'transaction_id': ''
+    });
+  </script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { background: #f4f6f8; color: #222; min-height: 100vh; display: flex; flex-direction: column; }
@@ -54,3 +69,20 @@
   </footer>
 </body>
 </html>
+```[cite: 12, 13]
+
+### Como publicar e conferir se funcionou
+<Steps>
+  <Step subtitle="Salvar e enviar para a Vercel" title="Atualize o arquivo obrigado.html no seu projeto">
+    Substitua o conteúdo do seu `obrigado.html` pelo código acima e faça o novo *deploy* no site.
+    *Verification:* o novo *deployment* aparece como concluído/ativo no painel da Vercel.
+  </Step>
+  <Step subtitle="Testar no navegador" title="Abra a página de obrigado ao vivo">
+    Acesse `[https://amigodocoracao.vercel.app/obrigado.html](https://amigodocoracao.vercel.app/obrigado.html)` no navegador e veja o código-fonte (`Ctrl + U`)[cite: 10].
+    *Verification:* o código exibe `AW-18640757895` e `AW-18640757895/bRA1CJv6hNEdEIfJzbhF` dentro do `<head>`[cite: 12].
+  </Step>
+  <Step subtitle="Google Ads" title="Feche a janela do snippet e acompanhe o status">
+    Clique em **Fechar** na janela do *snippet* no Google Ads; a tag pode levar algumas horas ou o primeiro acesso real à página de obrigado para marcar como **Ativa**[cite: 12].
+    *Verification:* a ação de conversão **Compra da Web** / **Compra (1)** fica vinculada à campanha sem o alerta amarelo de medição pendente[cite: 9, 11].
+  </Step>
+</Steps>
